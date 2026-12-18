@@ -10,6 +10,7 @@ Un dossier par semaine, `AAAA/AAAA-MM-JJ/`, avec le script et la figure.
 |---|---|---|---|
 | 2026-09-29 | Accès aux soins dans les centres urbains | ACP (FactoMineR) et cartes des deux premiers axes | [![](2026/2026-09-29/health.png)](2026/2026-09-29/) |
 | 2026-09-29 | Accès aux soins dans les centres urbains | Accès à l'hôpital : densité, placement (modèle nul) et pharmacies | [![](2026/2026-09-29/health_access_placement.png)](2026/2026-09-29/) |
+| 2026-12-15 | Personnalité de l'année du magazine Time | Pyramide des âges des désignations, hommes et femmes | [![](2026/2026-12-15/person_of_the_year.png)](2026/2026-12-15/) |
 
 ## Reproduire
 
